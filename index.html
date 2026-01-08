@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deepak Adik | 3D Portfolio</title>
+     <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Three.js CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+
+    <!-- 3D background -->
+    <canvas id="bg"></canvas>
+
+    <!-- Navbar -->
+    <header>
+        <div class="logo"><a href="#home">Deepak Adik</a></div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+             <a href="#skills">Skills</a>
+            <a href="#downloads">Downloads</a>
+            <a href="#contact">Contact me</a>
+        </nav>
+    </header>
+
+    <section id="home" class="page">
+    <div class="home-container">
+
+        <!-- (A) Left Side Content -->
+        <div class="home-text">
+            <h1>Hello, I am <span class="rgb-text">Deepak Adik</span></h1>
+
+
+            <h2 class="typing-text">
+                Mechanical Design Engineer |
+                AutoCAD | SolidWorks | CATIA | Creo
+            </h2>
+
+            <p class="intro">
+                I design high-precision 3D models, assemblies and engineering drawings.
+                Passionate about transforming ideas into engineering reality.
+            </p>
+
+            <div class="home-buttons">
+                <a href="#downloads" class="btn">Download CV</a>
+                <a href="#contact" class="btn secondary">Hire Me</a>
+            </div>
+
+            <div class="stats-box">
+                <div class="stat">
+                    <h3>50+</h3>
+                    <p>2D Drawings</p>
+                </div>
+                <div class="stat">
+                    <h3>200+</h3>
+                    <p>3D Models</p>
+                </div>
+                <div class="stat">
+                    <h3>5+</h3>
+                    <p>Projects</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- (B) Right Side Profile Photo -->
+       <div class="home-photo rgb-border">
+    <img src="yourphoto.jpg" alt="Deepak Photo">
+</div>
+
+
+    </div>
+</section>
+
+
+   <section id="about" class="page">
+
+    <div class="about-effects">
+    <span></span><span></span><span></span>
+    <span></span><span></span><span></span>
+</div>
+
+    <div class="about-card">
+
+        <h2>About Me</h2>
+
+        <p>
+            I am <strong>Deepak Adik</strong>, a passionate 
+            <strong>Mechanical Design Engineer</strong> specializing in 
+            CAD modelling, 3D product design, and engineering drawings. 
+            With strong hands-on skills in 
+            <strong>AutoCAD, SolidWorks, CATIA, and Creo</strong>, 
+            I create precise 3D models, assemblies, and 
+            manufacturing-ready designs.
+        </p>
+
+        <p>
+            I have completed a Mechanical Design internship at 
+            <strong>Infinite Graphix Technologies Pvt. Ltd.</strong> 
+            where I worked on real industrial projects, advanced modelling, 
+            and improved design accuracy.
+        </p>
+
+        <h3>Technical Certifications:</h3>
+        <ul class="about-list">
+            <li>AutoCAD</li>
+            <li>SolidWorks Mechanical CADD (91%)</li>
+            <li>CATIA Master Certificate</li>
+            <li>Creo</li>
+            <li>T-Flex (MachineLearning.org.in)</li>
+            <li>Google Foundations of Cybersecurity</li>
+            <li>IIT Bombay Python Training (90%)</li>
+            <li>Microsoft Network & IP Basics</li>
+        </ul>
+
+        <p>
+            My mission is to become a high-level Design Engineer and 
+            contribute to innovative mechanical systems through accurate 
+            and efficient CAD engineering.
+        </p>
+
+    </div>
+</section>
+
+<section id="skills" class="skills-section">
+
+    <h2 class="skills-title">Skills</h2>
+    <p class="skills-subtitle">My technical abilities and software expertise</p>
+
+    <div class="skills-grid">
+
+        <!-- CAD / Mechanical -->
+        <div class="skill-card"><div class="skill-3d" data-logo="A">A</div><h3>AutoCAD</h3></div>
+        <div class="skill-card"><div class="skill-3d" data-logo="SW">SW</div><h3>SolidWorks</h3></div>
+        <div class="skill-card"><div class="skill-3d" data-logo="CR">CR</div><h3>Creo</h3></div>
+        <div class="skill-card"><div class="skill-3d" data-logo="ED">ED</div><h3>Engineering Drawings</h3></div>
+        <div class="skill-card"><div class="skill-3d" data-logo="D2">D2</div><h3>2D Drafting</h3></div>
+        <div class="skill-card"><div class="skill-3d" data-logo="D3">D3</div><h3>3D Modeling</h3></div>
+        <div class="skill-card"><div class="skill-3d" data-logo="EV">EV</div><h3>Exploded Views</h3></div>
+        <div class="skill-card"><div class="skill-3d" data-logo="MS">MS</div><h3>Motion Study</h3></div>
+        <div class="skill-card"><div class="skill-3d" data-logo="AD">AD</div><h3>Assembly Design</h3></div>
+        <div class="skill-card"><div class="skill-3d" data-logo="TD">TD</div><h3>Technical Documentation</h3></div>
+
+        <!-- Programming / IT -->
+        <div class="skill-card"><div class="skill-3d" data-logo="Py">Py</div><h3>Python</h3></div>
+        <div class="skill-card"><div class="skill-3d" data-logo="JS">JS</div><h3>JavaScript</h3></div>
+        <div class="skill-card"><div class="skill-3d" data-logo="Net">Net</div><h3>Networking</h3></div>
+
+        <!-- Extra -->
+        <div class="skill-card"><div class="skill-3d" data-logo="Ps">Ps</div><h3>Photoshop</h3></div>
+        <div class="skill-card"><div class="skill-3d" data-logo="PS">PS</div><h3>Problem Solving</h3></div>
+        <div class="skill-card"><div class="skill-3d" data-logo="Doc">Doc</div><h3>Documentation</h3></div>
+
+    </div>
+
+</section>
+
+
+    <!-- DOWNLOADS SECTION -->
+  <section id="downloads" class="page">
+    <div class="downloads-container">
+
+        <h2 class="downloads-title">Downloads</h2>
+        <p class="downloads-subtitle">Click Here to download directly.</p>
+
+        <div class="download-grid">
+
+            <!-- 1 Resume -->
+            <a class="download-card" href="downloads/DEEPAK ADIK FINAL RESUME F.pdf" download>
+                <div class="download-icon">📝</div>
+                <h3>Final Resume</h3>
+                <p>Updated portfolio resume</p>
+            </a>
+
+            <!-- 2 Joining Letter -->
+            <a class="download-card" href="downloads/Deepak Adik joining letter.pdf" download>
+                <div class="download-icon">📄</div>
+                <h3>Joining Letter</h3>
+                <p>Official offer letter</p>
+            </a>
+
+            <!-- 3 AutoCAD + SW + T-Flex Certificate -->
+            <a class="download-card" href="downloads/Deepak Adik MACHINE LEARNING.pdf" download>
+                <div class="download-icon">🎓</div>
+                <h3>CAD Master Certificate</h3>
+                <p>AutoCAD + SolidWorks + T-Flex</p>
+            </a>
+
+            <!-- 4 SolidWorks CADD Certificate -->
+            <a class="download-card" href="downloads/Deepak Adik solidworks Certificate.pdf" download>
+                <div class="download-icon">⚙️</div>
+                <h3>SolidWorks Certificate</h3>
+                <p>Mechanical CADD (91%)</p>
+            </a>
+
+            <!-- 5 Google Cybersecurity Certificate -->
+            <a class="download-card" href="downloads/DEEPAK GOOGLE CERTIFICATE.pdf" download>
+                <div class="download-icon">🔐</div>
+                <h3>Google Certificate</h3>
+                <p>Cybersecurity Foundations</p>
+            </a>
+
+            <!-- 6 Python IIT Certificate -->
+            <a class="download-card" href="downloads/DEEPAK-ADIK-python.pdf" download>
+                <div class="download-icon">🐍</div>
+                <h3>Python Certificate</h3>
+                <p>IIT Bombay</p>
+            </a>
+
+            <!-- 7 Internship Completion -->
+            <a class="download-card" href="downloads/Internship Completion Letter.pdf" download>
+                <div class="download-icon">🏅</div>
+                <h3>Internship Letter</h3>
+                <p>Graphix Technologies</p>
+            </a>
+
+            <!-- 8 Microsoft Certificate -->
+            <a class="download-card" href="downloads/Microsoft Certificate of Completion.pdf" download>
+                <div class="download-icon">💻</div>
+                <h3>Microsoft Certificate</h3>
+                <p>Network & IP Basics</p>
+            </a>
+
+            <!-- 9 Darpan Event Certificate -->
+            <a class="download-card" href="downloads/WhatsApp Image.jpeg" download>
+                <div class="download-icon">🏆</div>
+                <h3>Darpan 2K25</h3>
+                <p>Essay Writing Certificate</p>
+            </a>
+
+
+            <!-- 10 All Projects ZIP -->
+<a class="download-card" 
+   href="downloads/All_Projects_Deepak.zip" 
+   download>
+    <div class="download-icon">📦</div>
+    <h3>All Projects Folder</h3>
+    <p>Download Complete ZIP (A to Z Projects)</p>
+</a>
+
+        </div>
+
+    </div>
+</section>
+
+
+
+    <!-- CONTACT SECTION -->
+   <section id="contact" class="contact-page">
+
+    <h2 class="contact-title">Contact Me</h2>
+    <p class="contact-subtitle">Connect with me on any platform</p>
+
+    <div class="contact-icons">
+
+<div class="contact-icons">
+<!-- Gmail -->
+<a href="mailto:adikdeepak0167@gmail.com" 
+   target="_blank" class="contact-icon">
+    <i class="fas fa-envelope"></i>
+    <span>Gmail</span>
+</a>
+
+        <!-- WhatsApp -->
+        <a href="https://api.whatsapp.com/send?phone=%2B918888080437&app_absent=0" 
+           target="_blank" class="contact-icon">
+            <i class="fab fa-whatsapp"></i>
+            <span>WhatsApp</span>
+        </a>
+
+
+<!-- Instagram -->
+        <a href="https://www.fiverr.com/s/pdYeApN" 
+           target="_blank" class="contact-icon">
+            <i class="fab fa-Fiverr"></i>
+            <span>Fiverr</span>
+        </a>
+
+
+
+
+
+
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/adikdeepak__0167/" 
+           target="_blank" class="contact-icon">
+            <i class="fab fa-instagram"></i>
+            <span>Instagram</span>
+        </a>
+
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/shankar.adik.528/" 
+           target="_blank" class="contact-icon">
+            <i class="fab fa-facebook"></i>
+            <span>Facebook</span>
+        </a>
+
+        <!-- GitHub -->
+        <a href="https://github.com/deepak0167" 
+           target="_blank" class="contact-icon">
+            <i class="fab fa-github"></i>
+            <span>GitHub</span>
+        </a>
+
+        <!-- Telegram -->
+        <a href="https://t.me/8888080437" 
+           target="_blank" class="contact-icon">
+            <i class="fab fa-telegram"></i>
+            <span>Telegram</span>
+        </a>
+
+        <!-- Snapchat -->
+        <a href="https://www.snapchat.com/add/adikdeepak0167" 
+           target="_blank" class="contact-icon">
+            <i class="fab fa-snapchat"></i>
+            <span>Snapchat</span>
+        </a>
+
+    </div>
+
+</section>
+<section id="projects" class="projects-section">
+
+    <h2 class="projects-title">Major Projects</h2>
+    <div class="deepak-edit"><p>My Mechanical Design Projects</p>
+</div>
+    <div class="projects-grid-2">
+
+        <!-- AutoCAD -->
+        <div class="project-card">
+            <h3>AutoCAD Project</h3>
+            <div class="project-image">
+                <img src="projects/autocad1.JPG" alt="AutoCAD Project">
+            </div>
+            <p>Autocad </p>
+        </div>
+
+        <!-- SolidWorks -->
+        <div class="project-card">
+            <h3>SolidWorks Project</h3>
+            <div class="project-image">
+                <img src="projects/solidworks1.jpg" alt="SolidWorks Project">
+            </div>
+            <p>piston & Cylinder With Motion .</p>
+        </div>
+
+       
+
+        <!-- Creo -->
+        <div class="project-card">
+            <h3>Creo Project</h3>
+            <div class="project-image">
+                <img src="projects/creo1.jpeg" alt="Creo Project">
+            </div>
+            <p>Creo projects .</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+    <script src="script.js"></script>
+    <script src="https://threejs.org/examples/jsm/loaders/FontLoader.js"></script>
+<script src="https://threejs.org/examples/jsm/geometries/TextGeometry.js"></script>
+
+</body>
+</html>
